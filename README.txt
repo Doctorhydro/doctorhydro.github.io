@@ -25,3 +25,6 @@ BEFORE PUBLISHING
 - Do not publish patient information or photos without appropriate consent.
 
 This starter uses Google Fonts from an online CDN. If offline font loading is unavailable, system fallback fonts will be used.
+
+
+UPDATE: Social links added: YouTube, Facebook, TikTok. Instagram can be added when supplied.
