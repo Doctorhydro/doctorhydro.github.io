@@ -11,3 +11,7 @@
 .social-links a span { color: #b6aa96; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; }
 .social-links a strong { font-size: 1rem; font-weight: 600; }
 @media (max-width: 700px) { .social-links { grid-template-columns: 1fr; } .social-links a { min-height: 90px; } }
+
+/* Doctor Hydro brand assets */
+.brand-logo{width:42px;height:42px;object-fit:cover;border-radius:50%;border:1px solid rgba(199,166,106,.55);box-shadow:0 0 18px rgba(199,166,106,.14)}
+.hero-logo{position:relative;z-index:2;width:min(88%,390px);height:auto;max-height:390px;object-fit:contain;filter:drop-shadow(0 0 35px rgba(199,166,106,.18));}
